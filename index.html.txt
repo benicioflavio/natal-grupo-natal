@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natal no Grupo Natal — Festa Americana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Biblioteca oficial do Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="flyer-container">
+    <!-- Cabeçalho idêntico à arte -->
+    <header class="header">
+      <div class="logo-circle" title="Narcóticos Anônimos">
+        <span class="na-symbol">NA</span>
+      </div>
+
+      <div class="title-group">
+        <span class="subtitle-top">GRUPO</span>
+        <h1 class="main-title">NATAL</h1>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="logo-circle csa-badge" title="CSA Dunas">
+        <span class="csa-text">CSA<br>DUNAS</span>
+      </div>
+    </header>
+
+    <!-- Chamada Principal -->
+    <section class="hero">
+      <p class="invite-text">CONVIDA TODOS PARA NOSSA</p>
+      <h2 class="event-title">FESTA AMERICANA</h2>
+      <div class="gold-line full"></div>
+      <p class="tagline">CELEBRANDO A UNIÃO E A RECUPERAÇÃO!</p>
+      <p class="description">
+        O Grupo Natal convida todos para a nossa festa americana de Natal. Cada um traz um prato e a gente celebra junto!
+      </p>
+    </section>
+
+    <!-- Bloco de Informações com a Árvore Minimalista -->
+    <section class="info-section">
+      <!-- Árvore de Natal estilizada igual à foto -->
+      <svg class="christmas-tree" viewBox="0 0 140 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="55,5 61,21 78,21 64,31 69,47 55,37 41,47 46,31 32,21 49,21" fill="#FFD100"/>
+        <path d="M55 45 L30 75 L75 72 L22 110 L88 106 L15 150 L102 145 L8 192 L120 185" 
+              stroke="#FFD100" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="details-list">
+        <div class="detail-item">
+          <div class="icon-badge">📅</div>
+          <div>
+            <span class="detail-label">DIA:</span>
+            <strong class="detail-highlight">24/12 <small>(quinta-feira)</small></strong>
+          </div>
+        </div>
+
+        <div class="detail-item">
+          <div class="icon-badge">🕖</div>
+          <div>
+            <span class="detail-label">HORÁRIO:</span>
+            <strong class="detail-highlight">19h às 21h</strong>
+          </div>
+        </div>
+
+        <div class="open-meeting-pill">
+          REUNIÃO ABERTA
+        </div>
+
+        <div class="detail-item">
+          <div class="icon-badge">📍</div>
+          <div>
+            <span class="detail-label">ENDEREÇO:</span>
+            <p class="address-text">Rua Professor Fontes Galvão, 750<br>Tirol, Natal - RN</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner inferior da arte -->
+    <div class="bottom-banner">
+      <div class="bowl-icon">🍲</div>
+      <div class="banner-divider"></div>
+      <div class="banner-text">
+        <strong>Festa americana</strong>
+        <span>cada um traz um prato</span>
+      </div>
+    </div>
+
+    <!-- Lista Interativa de Sugestões -->
+    <main class="checklist-section">
+      <h3 class="section-heading">🍽️ Sugestões do que trazer — escolha um item:</h3>
+      <p class="section-sub">Clique em <strong>"Eu levo"</strong>, digite seu nome e confirme para registrar na lista.</p>
+
+      <div id="lista-categorias" class="categories-wrapper">
+        <p class="loading">Carregando lista de itens...</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Grupo Natal • Feliz Natal em Recuperação!
+    </footer>
+  </div>
+
+  <!-- Modal para adicionar o nome -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-box">
+      <h4 id="modal-item-titulo">Item selecionado</h4>
+      <p>Digite seu nome (ou apelido) para confirmar que vai levar este item:</p>
+      <input type="text" id="input-nome" placeholder="Ex: João S." maxlength="40" />
+      <div class="modal-actions">
+        <button id="btn-cancelar" class="btn-secondary">Cancelar</button>
+        <button id="btn-confirmar" class="btn-primary">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
