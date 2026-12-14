@@ -1,6 +1,6 @@
 // 1. Configure suas credenciais do Supabase aqui:
 const SUPABASE_URL = 'https://kghihaiktaqxsscnmnse.supabase.co/rest/v1/';
-const SUPABASE_KEY = 'sb_publishable_ceYmhdG95DidVv9wxmGYqg_GyUyJ2ke';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtnaGloYWlrdGFxeHNzY25tbnNlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyNjgxMzksImV4cCI6MjExMjg0NDEzOX0.taIE5xjGqvDLMfmIopk4iiK5SN_rAzAdFvpxJaz6d6M';
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const listaContainer = document.getElementById('lista-categorias');
